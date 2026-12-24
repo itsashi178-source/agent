@@ -1,4 +1,5 @@
- import os
+# AI Research Agent
+import os
 from datetime import date
 
 # Turn off CrewAI telemetry and tracing (must be set before importing CrewAI)
